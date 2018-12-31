@@ -25,9 +25,9 @@ The **entityBlacklist** field holds a list of entity names, given in **modid:nam
 The **alwaysOnEntity** field holds a list of entity names, given in **modid:name** format, that will always spawn with this affix.
 
 ## Tier
-`"tier": <number>`
+`"tier": <integer>`
 
-The **tier** field holds a number. This number determines the tier requirement for the champion to spawn with this affix. If the champion does not meet this requirement, this affix will effectively be disabled for it.
+The **tier** field holds an integer number. This number determines the tier requirement for the champion to spawn with this affix. If the champion does not meet this requirement, this affix will effectively be disabled for it.
 
 # Example
 
