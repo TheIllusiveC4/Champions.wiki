@@ -1,5 +1,5 @@
 # Overview
-Champions does not have internal customization for its loot drops. However, all champions get their drops from a single loot table. This means that users can utilize customization mods such as [LootTweaker](https://minecraft.curseforge.com/projects/loottweaker) to edit the loot table, or any other methods that can hook into or replace the existing loot table.
+All champions get their drops from a single loot table if the loot table is enabled for use from the config file. This means that users can utilize customization mods such as [LootTweaker](https://minecraft.curseforge.com/projects/loottweaker) to edit the loot table, or any other methods that can hook into or replace the existing loot table.
 
 This primer is meant to introduce users to all the information they may need to know about the loot table itself to facilitate any sort of external customizations they wish to make.
 
