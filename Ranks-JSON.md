@@ -32,7 +32,7 @@ The **chance** field holds a number between 0 and 1 that controls how often each
 ## Potions
 `"potions": <list of potions>`
 
-The **potions** field holds a list of potions in the format "resourcelocation;amplifier". All of these potions will be applied for 10 seconds, every 5 seconds. Thus, these are permanent effects on the champion. 
+The **potions** field holds a list of potions in the format "resourcelocation", or "resourcelocation;amplifier" if an amplifier needs to be specified. All of these potions will be applied for 10 seconds, every 5 seconds. Thus, these are permanent effects on the champion. 
 
 # Example
 
