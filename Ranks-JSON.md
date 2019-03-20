@@ -29,6 +29,11 @@ The **growthFactor** field holds an integer value that controls the multiplier g
 
 The **chance** field holds a number between 0 and 1 that controls how often each rank will spawn. **Note that each chance is multiplicative.** For example, lowering the chance for any given tier will also lower the chance for all tiers above it. This is because this chance is applied to every successive tier when the champion spawns.
 
+## Potions
+`"potions": <list of potions>`
+
+The **potions** field holds a list of potions in the format "resourcelocation;amplifier". All of these potions will be applied for 10 seconds, every 5 seconds. Thus, these are permanent effects on the champion. 
+
 # Example
 
 ```
@@ -37,7 +42,8 @@ The **chance** field holds a number between 0 and 1 that controls how often each
     "color": 13382655,
     "affixes": 4,
     "growthFactor": 16,
-    "chance": 0.2
+    "chance": 0.2,
+    "potions": ["minecraft:invisibility","minecraft:regeneration;2"]
 }
 ```
-From this configuration, the rank is given a tier of 4 which places it above ranks 0, 1, 2, and 3. Champions of this rank will be given a purplish color, 4 affixes, have their respective stats incremented by a factor of 16, and has a 20% chance to be given to a mob that was already given tier 3.
+From this configuration, the rank is given a tier of 4 which places it above ranks 0, 1, 2, and 3. Champions of this rank will be given a purplish color, 4 affixes, have their respective stats incremented by a factor of 16, and has a 20% chance to be given to a mob that was already given tier 3. Champions will permanently have the Invisibility potion and the Regeneration 3 potion active.
