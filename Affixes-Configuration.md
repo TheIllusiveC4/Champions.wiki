@@ -20,7 +20,7 @@ The **enabled** field controls whether the affix is enabled or not. When set to 
 The **mobList** field holds a list of entity names, given in **modid:name** format, to be used with the mob permissions field.
 
 ## Mob Permissions
-`mobPermissions = "BLACKLIST/WHITELIST"
+`mobPermissions = "BLACKLIST/WHITELIST"`
 
 Determines whether the mob list field represents a blacklist or a whitelist.
 
