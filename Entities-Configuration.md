@@ -1,6 +1,8 @@
 # Overview
 The **champions-entities.toml** file is generated automatically when loading up a world with Champions for the first time. It is located in the **serverconfig** folder in your world save folder. This page will provide detailed explanations about the properties of the toml objects.
 
+Note that this configuration file is only necessary to configure the settings for specific entities. No configuration is necessary to simply have a mob spawn as a champion in general.
+
 # TOML Fields
 ## Entity
 `entity = <name of entity>`
