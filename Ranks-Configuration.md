@@ -27,7 +27,7 @@ The **growthFactor** field holds an integer value that controls the multiplier g
 ## Chance
 `chance = <decimal number between 0.0 and 1.0>`
 
-The **chance** field holds a number between 0.0 and 1.0 that controls how often each rank will spawn. **Note that each chance is multiplicative.** For example, lowering the chance for any given tier will also lower the chance for all tiers above it. This is because this chance is applied to every successive tier when the champion spawns.
+The **chance** field holds a decimal number between 0.0 and 1.0 that controls how often each rank will spawn. **Note that each chance is multiplicative.** For example, lowering the chance for any given tier will also lower the chance for all tiers above it. This is because this chance is applied to every successive tier when the champion spawns.
 
 ## Effects
 `effects = [<list of potion effects>]`
